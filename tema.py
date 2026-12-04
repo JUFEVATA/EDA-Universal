@@ -35,20 +35,20 @@ TAMANO_TEXTO_GRAFICOS = 13
 # ---------------------------------------------------------------------------
 MODO_OSCURO = True
 
-COLOR_FONDO = "#0B1518"
-COLOR_TARJETAS = "#14272B"
-COLOR_BORDES = "#245057"
-COLOR_TEXTO = "#D9F3EF"
-COLOR_TITULOS = "#F0FFFC"
-COLOR_TEXTO_SECUNDARIO = "#8EBBB5"
-COLOR_PRINCIPAL = "#10B981"
+COLOR_FONDO = "#160A0C"
+COLOR_TARJETAS = "#271014"
+COLOR_BORDES = "#57202B"
+COLOR_TEXTO = "#F5E5E8"
+COLOR_TITULOS = "#FFFFFF"
+COLOR_TEXTO_SECUNDARIO = "#C58D98"
+COLOR_PRINCIPAL = "#E11D48"
 
 # ---------------------------------------------------------------------------
 # 4. ENCABEZADO
 # ---------------------------------------------------------------------------
-ENCABEZADO_COLOR_1 = "#064E4B"
-ENCABEZADO_COLOR_2 = "#087F75"
-ENCABEZADO_COLOR_3 = "#10B981"
+ENCABEZADO_COLOR_1 = "#450A0A"
+ENCABEZADO_COLOR_2 = "#991B1B"
+ENCABEZADO_COLOR_3 = "#E11D48"
 ENCABEZADO_COLOR_TEXTO = "#FFFFFF"
 
 # ---------------------------------------------------------------------------
@@ -61,30 +61,30 @@ SOMBRAS = True
 # 6. COLORES DE LOS GRÁFICOS
 # ---------------------------------------------------------------------------
 PALETA = [
-    "#10B981",  # Verde esmeralda
-    "#22D3EE",  # Turquesa brillante
-    "#3B82F6",  # Azul intenso
-    "#A78BFA",  # Violeta
-    "#F59E0B",  # Ámbar
-    "#F472B6",  # Rosa
+    "#E11D48",  # Rojo carmesí
+    "#EF4444",  # Rojo intenso
+    "#F87171",  # Rojo coral
+    "#BE123C",  # Rojo frambuesa
+    "#FB7185",  # Rosa rojizo
     "#F97316",  # Naranja
-    "#E5E7EB"   # Gris claro
+    "#FBBF24",  # Amarillo dorado
+    "#F3E8EA"   # Blanco rosado
 ]
 
 SECUENCIAL = [
-    "#D1FAE5",
-    "#A7F3D0",
-    "#6EE7B7",
-    "#34D399",
-    "#10B981",
-    "#047857",
-    "#064E3B"
+    "#FEE2E2",
+    "#FECACA",
+    "#FCA5A5",
+    "#F87171",
+    "#EF4444",
+    "#DC2626",
+    "#7F1D1D"
 ]
 
 DIVERGENTE = [
-    "#EF4444",
+    "#991B1B",
     "#FCA5A5",
     "#334155",
-    "#5EEAD4",
-    "#0F766E"
+    "#FDA4AF",
+    "#BE123C"
 ]
